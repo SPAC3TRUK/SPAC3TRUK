@@ -1,38 +1,117 @@
-# Welcome to my GitHub profile 👋
+# 👋 Hi, I'm Christian Mosci
 
-I am Christian Mosci in art SPAC3TRUK 🚀
-- [Visit other service](https://linktr.ee/spac3truk).
+### 🚀 CEO & Founder of Mosci Software | Independent Developer | Engineering Student | Digital Creator
 
-🌱 I’m currently learning and developing in [C#,C++,Python,Js,css,html,java,Json,Dart,Php].
+I am **Christian Mosci**, also known as **SPAC3TRUK** — computer engineering and electronics student, a technology enthusiast, independent developer, entrepreneur, and Italian content creator.
 
-👨‍🏫 I’m currently studying computer science in Italy.
+I am passionate about electronics, computer science, software development, iot, ai and innovation. I enjoy turning ideas into concrete projects, exploring emerging technologies, and creating digital solutions that combine creativity, functionality, and technical knowledge.
 
-📫 How to contact me:
-- [Google PlayStore](https://play.google.com/store/apps/dev?id=8359076747886912571).
-- Main email: [christian.mosci@gmail.com] (For main contacts)
-- Secondary email available on request: [mosci.software@gmail.com] (For specific communications)
-- [Instagram](https://instagram.com/christian_mosci/).
-- [YouTube](https://www.youtube.com/channel/UC_w_Tv8mzTKADdcNQ_Iezow).
-- [Linkedin](https://www.linkedin.com/in/christianmosci?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app).
-- [Twitter x](https://twitter.com/SPAC3TRUK).
-- [Twitch](https://www.twitch.tv/spac3truk/).
-- [Thingiverse](https://www.thingiverse.com/spac3truk/designs).
-- [LinkTree](https://linktr.ee/spac3truk).
-    
-👨‍💻 Some of my projects:
+As the **founder and CEO of Mosci Software**, I work on independent software, iot, hardware, and 3D modeling projects, continually developing my technical and entrepreneurial skills.
 
--[OVERNOTE](https://github.com/SPAC3TRUK/OVERNOTE).
+I'm also a YouTube creator and share my passion for technology, experimentation, and digital innovation.
 
--[Bell-Manger(collaboration)](https://github.com/il-prof-f-a/Bell-manager_esp32).
+---
 
--[Air-Link(Esp8266)](https://github.com/SPAC3TRUK/Air-Link-Esp8266-).
+## 💻 Areas of interest and expertise
 
--[DiamondMinecraftLamp(Esp32)](https://github.com/SPAC3TRUK/ESP32-MinecraftDiamondLamp).
+- **Software Development:** Mobile applications, desktop software, iot, and digital solutions.
+- **Game Development:** Game mechanics, interactive experiences, and creative projects.
+- **IoT and embedded systems:** Microcontrollers, ESP32, ESP8266, electronics, embedded, and connected devices.
+- **Web Development:** frontend and Gui/Ux design.
+- **Engineering and Technology:** Computer Science, Hardware, Automation, and Technological Innovation.
+- **Entrepreneurship:** Product development, independent projects, small business projects.
+- **Content Creation:** YouTube, Social Media, Technology, Tutorials, and Digital Media.
 
- 
-🔗 Follow me on github to stay updated on my projects and contributions!
+## 🛠️ Technologies & Programming Languages
 
-<!---
-SPAC3TRUK/SPAC3TRUK is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cs,cpp,c,python,js,html,css,java,dart,php" />
+</p>
+
+**Additional technologies & tools:**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,unity,unreal,react,vite,docker,git,github,vscode,visualstudio,linux" />
+</p>
+
+*Always learn, devise, experiment, and expand my technical knowledge.*
+
+## 🚀 Featured Projects
+
+Here are some of my projects, experiments, and collaborations:
+
+| Project | Description |
+|---|---|
+| [OVERNOTE](https://github.com/SPAC3TRUK/OVERNOTE) | Android application for taking notes, organizing ideas and managing daily tasks. |
+| [Bell Manager](https://github.com/il-prof-f-a/Bell-manager_esp32) | Bell management system for school or work environments, based on Esp32 (Collaboration). |
+| [Air-Link](https://github.com/SPAC3TRUK/Air-Link-Esp8266-) | IoT weather station based on ESP8266, designed for continuous, real-time monitoring of environmental parameters.|
+| [Diamond Minecraft Lamp](https://github.com/SPAC3TRUK/ESP32-MinecraftDiamondLamp) | An ESP32 Mini smart lamp themed after the Minecraft Diamond Block. |
+
+Look at my projects!!
+
+## 🎓 Education and continuous learning
+
+I am currently studying **Electronic Engineering in Italy**, developing my knowledge of programming, hardware, IOT, computer systems and technology.
+
+## 🏢 Mosci Software
+
+**Transforming ideas into digital solutions.**
+
+Mosci Software represents my entrepreneurial vision and commitment to software development, technology exploration, and creating innovative digital products.
+
+## 🌐 Find Me Online
+
+<p align="left">
+  <a href="https://linktr.ee/spac3truk">
+    <img src="https://img.shields.io/badge/Website%20%26%20Links-Linktree-39E09B?style=for-the-badge&logo=linktree&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/christianmosci">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://www.youtube.com/channel/UC_w_Tv8mzTKADdcNQ_Iezow">
+    <img src="https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white" />
+  </a>
+  <a href="https://www.instagram.com/christian_mosci/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="https://www.thingiverse.com/spac3truk/designs">
+    <img src="https://img.shields.io/badge/Thingiverse-Explore-248BFB?style=for-the-badge&logo=thingiverse&logoColor=white" />
+  </a>
+</p>
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img height="180"
+    src="https://github-stats-extended.vercel.app/api?username=SPAC3TRUK&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+    alt="GitHub Statistics" />
+  <img height="180"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=SPAC3TRUK&layout=compact&theme=tokyonight&hide_border=true"
+    alt="Most Used Languages" />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats-eight.vercel.app/?user=SPAC3TRUK&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+
+
+## 📬 Contact
+
+- **General & Professional Inquiries:** [christian.mosci@gmail.com](mailto:christian.mosci@gmail.com)
+- **Mosci Software & Business Inquiries:** [mosci.software@gmail.com](mailto:mosci.software@gmail.com)
+
+---
+
+<p align="center">
+  <b>"Think different"</b>
+  <br/>
+  <i>Think. Create. Build. Innovate.</i>
+  <br/><br/>
+  <sub>
+    Made with ❤️ in Italy
+    <img src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f1ee-1f1f9.png" width="13" alt="Italy flag"/>
+  </sub>
+</p>
