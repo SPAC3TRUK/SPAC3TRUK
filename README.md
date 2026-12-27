@@ -2,6 +2,9 @@
 
 ### 🚀 CEO & Founder of Mosci Software | Independent Developer | Engineering Student | Digital Creator
 
+![Developer](https://img.shields.io/badge/Developer-Christian%20Mosci-555555?style=for-the-badge)
+![Brand](https://img.shields.io/badge/Brand-Mosci%20Software-222222?style=for-the-badge)
+
 I am **Christian Mosci**, also known as **SPAC3TRUK** — computer engineering and electronics student, a technology enthusiast, independent developer, entrepreneur, and Italian content creator.
 
 I am passionate about electronics, computer science, software development, iot, ai and innovation. I enjoy turning ideas into concrete projects, exploring emerging technologies, and creating digital solutions that combine creativity, functionality, and technical knowledge.
