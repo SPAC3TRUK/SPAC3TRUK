@@ -34,7 +34,7 @@ I'm also a YouTube creator and share my passion for technology, experimentation,
 **Additional technologies & tools:**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,unity,unreal,react,vite,docker,git,github,vscode,visualstudio,linux" />
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,unity,unreal,react,vite,docker,git,github,vscode,visualstudio,flutter,linux" />
 </p>
 
 *Always learn, devise, experiment, and expand my technical knowledge.*
